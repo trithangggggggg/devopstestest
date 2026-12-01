@@ -30,7 +30,10 @@ dependencies {
 
 tasks.named('test') {
     useJUnitPlatform()
+<<<<<<< HEAD
     enabled = false   // tạm tắt test cho build nhanh
+=======
+>>>>>>> feature/bao-cao
 }
 
 // Tệp jar chạy được: build/libs/shoplite.jar

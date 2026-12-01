@@ -1,6 +1,7 @@
 {
   "name": "ShopLite DevOps",
-"image": "mcr.microsoft.com/devcontainers/java:17-bookworm",  "features": {
+"image": "mcr.microsoft.com/devcontainers/java:17-bookworm",  
+"features": {
     "ghcr.io/devcontainers/features/docker-in-docker:2": {},
     "ghcr.io/devcontainers/features/github-cli:1": {}
   },
